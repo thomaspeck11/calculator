@@ -138,9 +138,14 @@ class _MyHomePageState extends State<MyHomePage> {
               Row(
                 children: [
                   _buildButton('0'),
+                  _buildButton('.'), // 👈 Added decimal button
                   _buildButton('C', color: Colors.red),
-                  _buildButton('=', color: Colors.green),
                   _buildButton('+', color: Colors.orange),
+                ],
+              ),
+              Row(
+                children: [
+                  _buildButton('=', color: Colors.green),
                 ],
               ),
             ],
